@@ -170,7 +170,7 @@ export default function Contact() {
 
                 <p className="text-[#333333] text-[10px] text-center">
                   Or book instantly via{' '}
-                  <a href="https://wa.me/971500000000" className="text-[#C0392B] hover:underline">
+                  <a href="https://wa.me/971585324519" className="text-[#C0392B] hover:underline">
                     WhatsApp
                   </a>
                 </p>

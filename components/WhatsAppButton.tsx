@@ -5,7 +5,7 @@ import { motion } from 'framer-motion'
 export default function WhatsAppButton() {
   return (
     <motion.a
-      href="https://wa.me/971500000000?text=Hi%20Zafran%20Barber%2C%20I%27d%20like%20to%20book%20an%20appointment."
+      href="https://wa.me/971585324519?text=Hi%20Zafran%20Barber%2C%20I%27d%20like%20to%20book%20an%20appointment."
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Book via WhatsApp"
